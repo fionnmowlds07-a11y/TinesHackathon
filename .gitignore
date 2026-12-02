@@ -1,0 +1,12 @@
+# Dependencies and build output
+node_modules/
+.next/
+*.tsbuildinfo
+
+# Local scan data and secrets
+.data/
+.env*
+!.env.example
+
+# OS / editor
+.DS_Store
